@@ -1,5 +1,9 @@
 <div dir="rtl" align="right">
 
+<p align="center">
+  <img src="assets/icon.png" alt="أيقونة تطبيق طالبي برو" width="96" />
+</p>
+
 # طالبي برو (Taleby Pro) — مساعد المعلم الذكي لإدارة المجموعات
 
 <p>
@@ -14,6 +18,21 @@
 - **صفحة التطبيق الرسمية:** [https://www.derasat.app/taleby](https://www.derasat.app/taleby)
 - **جميع الإصدارات:** [GitHub Releases](https://github.com/Mr-khaledfawzi/taleby-pro/releases)
 - **تطبيقات المنظومة:** [منصة دراسات](https://www.derasat.app/) | [تطبيق نيّة](https://www.derasat.app/niyyah)
+
+---
+
+## لقطات من داخل التطبيق
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/screen3.png" alt="طالبي برو مجاني للمعلمين ويعمل بدون نت" width="420" /></td>
+    <td align="center"><img src="assets/screen4.png" alt="إدارة تعليمية بلا قيود وخصوصية أكبر" width="420" /></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/screen1.png" alt="تسجيل الحضور باستخدام QR" width="240" /></td>
+    <td align="center"><img src="assets/screen2.png" alt="إدارة تعليمية بلا قيود بدون إعلانات" width="240" /></td>
+  </tr>
+</table>
 
 ---
 
