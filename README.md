@@ -2,9 +2,11 @@
 
 # طالبي برو (Taleby Pro) — مساعد المعلم الذكي لإدارة المجموعات
 
-[[https://img.shields.io/badge/الإصدار-v1.0.0-111111?style=for-the-badge]](https://github.com/Mr-khaledfawzi/taleby-pro/releases/latest)
-[[https://img.shields.io/badge/أندرويد-APK-0066FF?style=for-the-badge]](https://www.derasat.app/taleby-apk)
-[[https://img.shields.io/badge/100%25%20محلي-بدون%20إعلانات%20أو%20تتبّع-10B981?style=for-the-badge]](https://www.derasat.app/taleby)
+<p>
+  <a href="https://github.com/Mr-khaledfawzi/taleby-pro/releases/latest"><img src="https://img.shields.io/badge/Version-v1.0.0-111111?style=for-the-badge" alt="Version v1.0.0" /></a>
+  <a href="https://www.derasat.app/taleby-apk"><img src="https://img.shields.io/badge/Android-APK-0066FF?style=for-the-badge" alt="Android APK" /></a>
+  <a href="https://www.derasat.app/taleby"><img src="https://img.shields.io/badge/Offline--First-100%25%20Private-10B981?style=for-the-badge" alt="Offline-First 100% Private" /></a>
+</p>
 
 تطبيق أندرويد متكامل مصمّم خصيصاً للمعلمين لإدارة المجموعات التعليمية والطلاب بكفاءة وسرعة وخصوصية مطلقة. يعمل **طالبي برو** محلياً بالكامل على جهازك (`Offline-First`) دون الحاجة لحسابات سحابية أو خوادم خارجية، ودون أي إعلانات أو تتبّع.
 
